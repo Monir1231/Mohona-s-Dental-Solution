@@ -43,9 +43,7 @@ export default function Navbar() {
               <span className="block font-display font-bold text-heading text-base sm:text-lg md:text-xl whitespace-nowrap">
                 {c.name}
               </span>
-              <span className="block text-[9px] sm:text-[11px] font-bold tracking-[0.12em] sm:tracking-[0.18em] text-primary uppercase whitespace-nowrap">
-                {c.tagline}
-              </span>
+              
             </span>
           </Link>
           <nav
