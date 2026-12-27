@@ -1,0 +1,270 @@
+{
+  "blog": [
+    {
+      "body": [
+        "Brush twice a day for two minutes with fluoride toothpaste, and spit rather than rinse heavily afterwards so the fluoride keeps working.",
+        "Clean between your teeth once a day with floss or interdental brushes — this is where most gum problems start.",
+        "Limit frequent sugary snacks and fizzy drinks. If you have them, keep them with meals instead of grazing all day.",
+        "Drink water after eating, and do not use your teeth as tools to open packets or bottles.",
+        "Visit your dentist regularly. Early treatment is simpler, cheaper and far more comfortable than waiting for pain."
+      ],
+      "date": "Demo article",
+      "excerpt": "Small daily habits that protect your teeth and gums between dental visits.",
+      "image": "images/blog-clinic.webp",
+      "slug": "daily-habits-healthy-smile",
+      "title": "5 Daily Habits for a Healthy Smile"
+    },
+    {
+      "body": [
+        "Tooth decay begins when bacteria in plaque turn sugar into acid, which slowly weakens enamel.",
+        "Early signs include white or brown spots, sensitivity to sweet or cold food, and food catching between teeth.",
+        "Fluoride toothpaste, daily cleaning between teeth and fewer sugary snacks are your best protection.",
+        "A dentist can spot early decay before it hurts. Small fillings are quick; deep decay may need root canal treatment.",
+        "If you notice pain, swelling or a broken tooth, book an appointment promptly instead of waiting."
+      ],
+      "date": "Demo article",
+      "excerpt": "Why decay starts, the early warning signs, and how to stop it early.",
+      "image": "images/blog-tools.webp",
+      "slug": "prevent-tooth-decay",
+      "title": "How to Prevent Tooth Decay"
+    },
+    {
+      "body": [
+        "A checkup finds cavities, gum disease and worn fillings early, when treatment is simplest.",
+        "Professional cleaning removes tartar that brushing cannot, helping prevent bleeding gums and bad breath.",
+        "For children, regular visits build a friendly habit and let the dentist monitor growing teeth.",
+        "Checkups are also the time to ask about implants, braces, whitening or any tooth that worries you.",
+        "Book your next visit on WhatsApp and keep your smile on track all year."
+      ],
+      "date": "Demo article",
+      "excerpt": "Regular checkups keep treatment small — for adults and children alike.",
+      "image": "images/blog-kids.webp",
+      "slug": "regular-dental-checkups-kids",
+      "title": "Benefits of Regular Dental Checkups"
+    }
+  ],
+  
+"clinic": {
+  "name": "Mohona's Dental Solution",
+  "fullName": "Mohona's Dental Solution Center",
+  "tagline": "Surgery & Implant Center",
+  
+  "address": "Ga-32/A, Shahjadpur, beside Cambrian College, Dhaka-1212",
+  "addressShort": "Ga-32/A, Shahjadpur, Dhaka-1212",
+  "area": "Shahjadpur, Dhaka",
+
+  "landmark": "Beside Cambrian College, Shahjadpur",
+  "coordinates": {
+    "lat": 23.7941457,
+    "lng": 90.4248793
+  },
+
+  "map": {
+    "latitude": 23.7941457,
+    "longitude": 90.4248793,
+    "zoom": 17
+  },
+
+  "mapsEmbedHref": "https://maps.google.com/maps?q=23.7941457,90.4248793&z=17&output=embed",
+
+  "googleMapsUrl": "https://www.google.com/maps/place/Mohona%E2%80%99s+Dental+Solution/@23.7774611,90.3888295,13.25z/data=!4m17!1m10!4m9!1m4!2m2!1d90.4219455!2d23.7508095!4e1!1m3!2m2!1d90.4248793!2d23.7941457!3m5!1s0x3755c78c6214c4cf:0xe81473426971b699!8m2!3d23.7941457!4d90.4248793!16s%2Fg%2F11qn82zqvd",
+
+  "googlePlaceId": "ChIJSRi4SX24VTcRYhmFm8YWLEM",
+  "googleMapsCid": "16723346614003418777",
+  "googleReviewsUrl": "https://www.google.com/maps/place/Mohona%E2%80%99s+Dental+Solution/",
+
+  "googleRating": 4.9,
+  "googleReviewCount": 281,
+
+  "phoneDisplay": "8801953513108",
+  "phoneTel": "8801953513108",
+  "whatsapp": "8801953513108",
+
+  "hours": "Saturday – Thursday, 10 AM – 9 PM",
+  "hoursShort": "Sat–Thu: 10 AM – 9 PM",
+  "closedDay": "Friday closed",
+
+  "openingHours": {
+    "timeZone": "Asia/Dhaka",
+    "openHour": 10,
+    "closeHour": 21,
+    "openLabel": "10 AM",
+    "closeLabel": "9 PM",
+    "closedDay": "Friday",
+    "daysLabel": "Sat–Thu: 10 AM – 9 PM · Friday Closed"
+  },
+
+  "aboutPoints": [
+    "Implant & oral surgery focus",
+    "Modern equipment & technology",
+    "Personalized treatment plans",
+    "Comfortable clinic environment"
+  ],
+
+  "aboutText": "At Mohona's Dental Solution Center, we believe every healthy smile starts with quality dental care. Our focus is dental implants and oral surgery, together with complete dental treatment in a comfortable, friendly environment in Shahjadpur, Dhaka.",
+
+  "demoLabel": "Demo Concept",
+  "heroBadge": "Trusted Dental Care in Shahjadpur, Dhaka",
+  "heroTitleA": "Healthy Smile,",
+  "heroTitleB": "Confident You.",
+  "heroText": "Mohona's Dental Solution Center provides dental implants, oral and maxillofacial surgery and complete dental care for you and your family in Shahjadpur, Dhaka."
+}
+,
+  "doctor": {
+    "initials": "MD",
+    "name": "Dr. Mohona ",
+    "note": "Dr. Mohona  leads Mohona's Dental Solution Center in Malibagh, with a focus on dental implants, oral surgery and prosthodontics. Qualifications shown are as listed on the clinic profile; please confirm current details with the clinic when booking.",
+    "role": "Senior Consultant & Dental Surgeon",
+    "qualifications": "BDS, D-Prostho, PGD, MPH — as listed on the clinic profile graphic",
+    "specialization": "Oral & Maxillofacial Surgery, Prosthodontics & Implant Dentistry",
+    "image": "images/doctor.webp"
+  },
+  "faqs": [
+    {
+      "a": "Most people benefit from a dental checkup every six months. Your dentist may suggest a different interval depending on your teeth and gum health.",
+      "q": "How often should I visit the dentist?"
+    },
+    {
+      "a": "Professional whitening is generally safe when your teeth and gums are healthy. The dentist will check first and explain what result you can expect.",
+      "q": "Is teeth whitening safe?"
+    },
+    {
+      "a": "A dental implant is a fixed replacement for a missing tooth root. After healing, a crown is placed on top so you can eat and smile with confidence.",
+      "q": "What are dental implants?"
+    },
+    {
+      "a": "Brush twice a day with fluoride toothpaste, clean between your teeth daily, limit sugary snacks and drinks, and visit for regular checkups.",
+      "q": "How can I prevent cavities?"
+    },
+    {
+      "a": "Use the appointment form on this website. It opens WhatsApp with your details ready to send to the clinic, and the clinic confirms your time.",
+      "q": "How can I book an appointment?"
+    },
+    {
+      "a": "476/C Azad Tower (2nd Floor), D.I.T. Road, Malibagh, Dhaka-1219 — above Rupali Bank, opposite Ibn Sina Diagnostic, near Abul Hotel / Malibagh Rail Gate. Use the Get Directions button in the location section for the route.",
+      "q": "Where is the clinic located?"
+    }
+  ],
+  "images": {
+    "hero": "images/hero.webp",
+    "clinic": "images/clinic.webp",
+    "implant": "images/implant.webp",
+    "chair": "images/chair-real.jpg"
+  },
+  "services": [
+    {
+      "detail": "Fixed replacement for missing teeth, planned step by step from assessment to final crown.",
+      "icon": "implant",
+      "id": "implants",
+      "name": "Dental Implants",
+      "short": "Permanent tooth replacement solutions."
+    },
+    {
+      "detail": "Surgical treatment including difficult extractions and jaw-related procedures, with clear aftercare guidance.",
+      "icon": "shield",
+      "id": "oral-surgery",
+      "name": "Oral & Maxillofacial Surgery",
+      "short": "Safe, planned surgical dental care."
+    },
+    {
+      "detail": "Restoring damaged or missing teeth with crowns, bridges and dentures that fit your bite and smile.",
+      "icon": "crown",
+      "id": "prosthodontics",
+      "name": "Prosthodontics",
+      "short": "Crowns, bridges and dentures."
+    },
+    {
+      "detail": "Smile improvement treatments planned around your natural teeth and facial harmony.",
+      "icon": "sparkles",
+      "id": "cosmetic",
+      "name": "Cosmetic Dentistry",
+      "short": "Enhance your smile."
+    },
+    {
+      "detail": "Braces and alignment treatment to correct crowded, spaced or misaligned teeth.",
+      "icon": "align",
+      "id": "orthodontics",
+      "name": "Orthodontics",
+      "short": "Straighten your teeth."
+    },
+    {
+      "detail": "Friendly checkups and treatment for children, with guidance for parents on daily care.",
+      "icon": "baby",
+      "id": "paediatric",
+      "name": "Paediatric Dentistry",
+      "short": "Gentle dental care for kids."
+    },
+    {
+      "detail": "Treatment for deep decay and tooth pain that removes infection and protects the tooth.",
+      "icon": "activity",
+      "id": "root-canal",
+      "name": "Root Canal Treatment",
+      "short": "Save your natural tooth."
+    },
+    {
+      "detail": "Professional whitening to lift stains and brighten your smile safely.",
+      "icon": "sun",
+      "id": "whitening",
+      "name": "Teeth Whitening",
+      "short": "Get a brighter smile."
+    },
+    {
+      "detail": "Combined treatment planning to rebuild function, comfort and appearance together.",
+      "icon": "heart",
+      "id": "smile-rehab",
+      "name": "Smile Rehabilitation",
+      "short": "Complete smile restoration."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Md Humayun K.",
+      "stars": 5,
+      "date": "Google review",
+      "text": "I had an excellent experience at Mohona's Dental Solution Center. I recently completed several treatments including RCT, re-RCT, fillings, scaling, and crowns with Dr. Mohona. He explains everything clearly and ensures the best care throughout the treatment. The clinic is clean and well managed, and the quality of treatment is outstanding."
+    },
+    {
+      "name": "Samad H.",
+      "stars": 5,
+      "date": "1 year ago on Google",
+      "text": "I had a fantastic experience with Dr. Manobendro Dash Shimul for my child’s & wife’s dental treatment."
+    },
+    {
+      "name": "Abu Md. Towhid N.",
+      "stars": 5,
+      "date": "Google review",
+      "text": "এক কথায় অসাধারণ এবং সম্পূর্ণ ট্রিটমেন্ট পাওয়া যায়।"
+    }
+  ],
+  "whyUs": [
+    {
+      "icon": "stethoscope",
+      "text": "Implant and oral surgery focused treatment.",
+      "title": "Expert Dental Care"
+    },
+    {
+      "icon": "cpu",
+      "text": "Modern equipment for planned, precise care.",
+      "title": "Advanced Technology"
+    },
+    {
+      "icon": "clipboard",
+      "text": "Treatment explained before it begins.",
+      "title": "Personalized Care Plan"
+    },
+    {
+      "icon": "calendar",
+      "text": "Book easily on WhatsApp, Sat–Thu.",
+      "title": "Flexible Appointment"
+    },
+    {
+      "icon": "map",
+      "text": "Azad Tower, right on D.I.T. Road.",
+      "title": "Easy Malibagh Location"
+    }
+  ],
+  "imageCaptions": {
+    "clinic": "Clinic interior · Google Maps photo",
+    "implant": "Treatment at Mohona's Dental Solution · Clinic photo"
+  }
+}
